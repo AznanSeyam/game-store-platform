@@ -6,6 +6,7 @@ using game_store_platform.Core.DTOs.Genre;
 
 
 
+
 namespace game_store_platform.Mappings
 {
     public class MappingProfile : Profile
